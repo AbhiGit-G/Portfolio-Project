@@ -26,7 +26,7 @@ public class CalisthenicsSkillTree {
 
     /**
      * @param skill
-     *            adds a skill into the set of skills
+     * adds a skill into the set of skills
      */
     public void addSkill(String skill) {
         this.allSkills.add(skill);
@@ -35,7 +35,7 @@ public class CalisthenicsSkillTree {
     /**
      * @param skill
      * @param prereq
-     *            Checks if allskills contains skill and the prereq.
+     * Checks if allskills contains skill and the prereq.
      */
     public void addPrerequisite(String skill, String prereq) {
         if (this.allSkills.contains(skill) && this.allSkills.contains(prereq)) {
@@ -45,7 +45,7 @@ public class CalisthenicsSkillTree {
 
     /**
      * @param skill
-     *            unlocks a skill (checks canUnlock first)
+     * unlocks a skill (checks canUnlock first)
      */
     public void unlockSkill(String skill) {
         if (this.canUnlock(skill)) {

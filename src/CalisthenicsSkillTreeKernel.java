@@ -1,3 +1,4 @@
+import components.set.Set;
 import components.standard.Standard;
 
 /**
@@ -62,5 +63,13 @@ public interface CalisthenicsSkillTreeKernel
      * @ensures canUnlock = true if prerequisites of the skill are unlocked
      */
     boolean canUnlock(String skill);
+
+    /**
+     * Returns all skills in this skill tree.
+     *
+     * @return the set of all skills
+     * @ensures getAllSkills contains every skill in this
+     */
+    Set<String> getAllSkills();
 
 }

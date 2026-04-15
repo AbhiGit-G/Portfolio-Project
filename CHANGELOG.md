@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Calendar Versioning](https://calver.org/) of
 the following form: YYYY.0M.0D.
 
+## 2026.04.15
+
+### Added
+
+- Implemented kernel class `CalisthenicsSkillTree1L`
+- Added representation using `Map<String, SkillData>`
+- Created `SkillData` class to store unlock status and prerequisites
+
+### Updated
+
+- Implemented all kernel methods.
+- Added assertions to enforce method preconditions
+
 ## 2026.04.06
 
 ### Added

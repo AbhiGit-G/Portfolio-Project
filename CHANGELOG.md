@@ -6,6 +6,59 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Calendar Versioning](https://calver.org/) of
 the following form: YYYY.0M.0D.
 
+## 2026.04.15
+
+### Added
+
+- Implemented kernel class `CalisthenicsSkillTree1L`
+- Added representation using `Map<String, SkillData>`
+- Created `SkillData` class to store unlock status and prerequisites
+
+### Updated
+
+- Implemented all kernel methods.
+- Added assertions to enforce method preconditions
+
+## 2026.04.06
+
+### Added
+
+- Designed abstract class `CalisthenicsSkillTreeSecondary` for the
+  CalisthenicsSkillTree component
+
+### Updated
+
+- Added `getAllSkills()` to kernel interface
+- Updated interfaces to use `components.set.Set` instead of `java.util.Set`
+
+## 2026.03.10
+
+### Added
+
+- Designed kernel and enhanced interfaces for Calisthenics skill tree component
+
+### Updated
+
+- Updated design to support multiple prerequisites per skill
+
+## 2026.02.26
+
+### Added
+
+- Designed a proof of concept java file for calesthenics component
+
+### Updated
+
+- Changed design to include hashMaps and hashTables
+
+## 2026.02.06
+
+### Added
+
+- Designed a CalisthenicsSkillTree component
+- Designed a CryptoMarketTracker component
+- Designed a CalorieTracker component
+
 ## [Unreleased]
 
 - Disabled an aspect of the coderunner extension

@@ -72,4 +72,14 @@ public interface CalisthenicsSkillTreeKernel
      */
     Set<String> getAllSkills();
 
+    /**
+     * Returns the set of prerequisites Skill.
+     *
+     * @param skill
+     *            the skill to get prerequisites for
+     * @return the set of prerequisite skill names
+     * @ensures getPrerequisites contains every prerequisite of skill in this
+     */
+    Set<String> getPrerequisites(String skill);
+
 }

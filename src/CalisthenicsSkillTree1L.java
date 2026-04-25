@@ -148,4 +148,16 @@ public class CalisthenicsSkillTree1L extends CalisthenicsSkillTreeSecondary {
         return allSkills;
     }
 
+    @Override
+    public Set<String> getPrerequisites(String skill) {
+        assert skill != null : "Violation of: skill is not null";
+        assert this.rep.hasKey(skill) : "Violation of: skill is in this";
+
+        Set<String> prereqs = new Set1L<>();
+        for (String prereq : this.rep.value(skill).prereqs) {
+            prereqs.add(prereq);
+        }
+        return prereqs;
+    }
+
 }
